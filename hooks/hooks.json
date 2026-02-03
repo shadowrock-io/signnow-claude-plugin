@@ -1,0 +1,24 @@
+{
+  "hooks": [
+    {
+      "event": "SessionStart",
+      "command": "bash ./scripts/check-mcp-server.sh",
+      "description": "Verify the SignNow MCP server is available",
+      "optional": true
+    },
+    {
+      "event": "PostToolUse",
+      "tool": "Write",
+      "command": "bash ./scripts/lint-signnow-code.sh \"$FILE_PATH\"",
+      "description": "Lint generated code for SignNow API best practices (no hardcoded secrets, HTTPS enforcement, auth headers, error handling)",
+      "optional": true
+    },
+    {
+      "event": "PostToolUse",
+      "tool": "Edit",
+      "command": "bash ./scripts/lint-signnow-code.sh \"$FILE_PATH\"",
+      "description": "Lint edited code for SignNow API best practices",
+      "optional": true
+    }
+  ]
+}

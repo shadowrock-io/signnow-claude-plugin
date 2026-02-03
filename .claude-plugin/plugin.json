@@ -1,0 +1,27 @@
+{
+  "name": "signnow",
+  "version": "0.2.0",
+  "description": "SignNow e-signature API developer companion for Claude Code — AI-powered documentation, code generation, workflow design, multi-tenant architecture, billing patterns, SDK advisory, and integration guidance for building commercial SignNow e-signature integrations. Supports embedded signing, webhooks, templates, branding, CRM connectors, and Organizations API.",
+  "author": { "name": "ShadowRock" },
+  "homepage": "https://github.com/shadowrock-io/signnow-claude-plugin",
+  "repository": "https://github.com/shadowrock-io/signnow-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "signnow",
+    "esignature",
+    "e-signature",
+    "electronic-signature",
+    "api",
+    "document-signing",
+    "integration",
+    "mcp",
+    "claude-code",
+    "claude-plugin",
+    "ai-developer-tools",
+    "embedded-signing",
+    "webhooks",
+    "multi-tenant",
+    "oauth2",
+    "sdk"
+  ]
+}

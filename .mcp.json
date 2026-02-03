@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "signnow-api-helper": {
+      "command": "uvx",
+      "args": ["sn-api-helper-mcp"]
+    }
+  }
+}
